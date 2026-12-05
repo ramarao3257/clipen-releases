@@ -9,7 +9,7 @@
             <sparkle:shortVersionString>1.6.62</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/pinni-vamshi/clipen-releases/releases/download/v1.6.62/Clipen-1.6.62.617.dmg" length="18912492" type="application/octet-stream" sparkle:edSignature="kIKLJGO0Hc2SXwYwR0NzBnmRqKJwBP3DWnDjBwPfTHEzvr1GmSDQFmzWLRICwPg3Y05CeAYCDxHA6Nx2VsMcDg=="/>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v1.6.62/Clipen-1.6.62.617.dmg" length="18912492" type="application/octet-stream" sparkle:edSignature="kIKLJGO0Hc2SXwYwR0NzBnmRqKJwBP3DWnDjBwPfTHEzvr1GmSDQFmzWLRICwPg3Y05CeAYCDxHA6Nx2VsMcDg=="/>
         </item>
 
         <item>
