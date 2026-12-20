@@ -8,7 +8,6 @@
             <sparkle:version>620</sparkle:version>
             <sparkle:shortVersionString>1.6.65</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v1.6.65/Clipen-1.6.65.620.dmg" length="39890482" type="application/octet-stream" sparkle:edSignature="R8L8qPc7BON4Sv3Z2H5DZpMjR5Imr+Rwro72zySlAfyiIaFgGPsglU15dJphIPLRcprXGSvmXYkRuM3a24PWCw=="/>
         </item>
         <item>
@@ -17,7 +16,6 @@
             <sparkle:version>619</sparkle:version>
             <sparkle:shortVersionString>1.6.64</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v1.6.64/Clipen-1.6.64.619.dmg" length="39930232" type="application/octet-stream" sparkle:edSignature="/SPeq0GQhxfmzZUnkf961gEkK6By3yOmbp02IGM+xo95YDREtCciJWxlLkfa6+CIV0e/ijji6Y+Q68Vpy1dcBg=="/>
         </item>
         <item>
@@ -26,7 +24,6 @@
             <sparkle:version>618</sparkle:version>
             <sparkle:shortVersionString>1.6.63</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v1.6.63/Clipen-1.6.63.618.dmg" length="40094354" type="application/octet-stream" sparkle:edSignature="KqttKpbuKv/HPbdB03C1vScD7ow63Wfuh7oZFnZSOEPrDoo+Z69fCMooWCsvC1CnIPrxXSC9CxgH+BlqUL53DA=="/>
         </item>
         <item>
