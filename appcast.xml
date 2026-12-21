@@ -3,6 +3,15 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>1.6.69 Beta (Menu bar improvements)</title>
+            <pubDate>Mon, 21 Dec 2026 05:37:49 GMT</pubDate>
+            <sparkle:version>624</sparkle:version>
+            <sparkle:shortVersionString>1.6.69</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v1.6.69-beta.624/Clipen-1.6.69.624.dmg" length="40117348" type="application/octet-stream" sparkle:edSignature="pTz01wDSjN7orJiC3Hm4zBZygPIKyOJbQYtRx5n4/CiBy+aPVXi4zoKwpn4dCskM5lCgenwUo8VEUcQq4/i4Bw=="/>
+        </item>
+        <item>
             <title>1.6.68 (Menu bar improvements)</title>
             <pubDate>Mon, 21 Dec 2026 04:09:35 GMT</pubDate>
             <sparkle:version>623</sparkle:version>
