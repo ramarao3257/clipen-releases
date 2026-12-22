@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.0.1 (Faster and lighter)</title>
+            <pubDate>Tue, 22 Dec 2026 23:27:12 GMT</pubDate>
+            <sparkle:version>629</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.1/Clipen-2.0.1.629.dmg" length="40893112" type="application/octet-stream" sparkle:edSignature="FJoXZbbW5I+hWLwPd1MWAzuN6p6WrhgVVAftV0nzyUW9YRV3vYdMcF+NGzx7mnOHV5i5zv/QQGMUKID90LOUBw=="/>
+        </item>
+        <item>
             <title>2.0.1 Beta (Pro badge)</title>
             <pubDate>Tue, 22 Dec 2026 21:03:13 GMT</pubDate>
             <sparkle:version>628</sparkle:version>
