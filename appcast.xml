@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.0.3 (Smoother menu bar panel, optional previews)</title>
+            <pubDate>Wed, 23 Dec 2026 02:57:19 GMT</pubDate>
+            <sparkle:version>631</sparkle:version>
+            <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.3/Clipen-2.0.3.631.dmg" length="41159978" type="application/octet-stream" sparkle:edSignature="atKR5b7vD2RMkNhpnpbaeFCXSAZKlg5kLfcm5v3047gxFYPmR8exab0oJRgNV72yB82pwDoQZpWriNK/MKkjCA=="/>
+        </item>
+        <item>
             <title>2.0.2 (Quicker menu bar panel)</title>
             <pubDate>Wed, 23 Dec 2026 00:32:54 GMT</pubDate>
             <sparkle:version>630</sparkle:version>
