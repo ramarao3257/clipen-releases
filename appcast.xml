@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.0.6 (Smarter autocomplete)</title>
+            <pubDate>Thu, 24 Dec 2026 12:56:03 GMT</pubDate>
+            <sparkle:version>634</sparkle:version>
+            <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.6/Clipen-2.0.6.634.dmg" length="41390648" type="application/octet-stream" sparkle:edSignature="ZZSsj4KSNOwpI03Qd+Au1WKBOe8Wn+yEK5tVjcotjG61uIPkG/sZe0GelLnvAgiZVZggZtaq0ueWpEr56UsdBg=="/>
+        </item>
+        <item>
             <title>2.0.5 (Clipen 2.0.5)</title>
             <pubDate>Thu, 24 Dec 2026 07:58:14 GMT</pubDate>
             <sparkle:version>633</sparkle:version>
