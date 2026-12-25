@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.0.8 (Clearer purchase restore)</title>
+            <pubDate>Fri, 25 Dec 2026 22:58:20 GMT</pubDate>
+            <sparkle:version>636</sparkle:version>
+            <sparkle:shortVersionString>2.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.8/Clipen-2.0.8.636.dmg" length="42201323" type="application/octet-stream" sparkle:edSignature="FkQZxVO6PXlvjchETo8KnvqfhDniFb6AnEFY5CzJCLferlIKgUG0aiqpfxoAWc93IENUFEH8gV0Wmb7sKeORBA=="/>
+        </item>
+        <item>
             <title>2.0.7 (Tips and updates that behave)</title>
             <pubDate>Fri, 25 Dec 2026 22:02:44 GMT</pubDate>
             <sparkle:version>635</sparkle:version>
