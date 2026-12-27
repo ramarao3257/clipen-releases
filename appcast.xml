@@ -7,6 +7,7 @@
             <pubDate>Sun, 27 Dec 2026 19:30:32 GMT</pubDate>
             <sparkle:version>640</sparkle:version>
             <sparkle:shortVersionString>2.0.11</sparkle:shortVersionString>
+            <sparkle:criticalUpdate></sparkle:criticalUpdate>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.11/Clipen-2.0.11.640.dmg" length="41599005" type="application/octet-stream" sparkle:edSignature="OMQ+pYSE2dQ4Gu97crMQu5+s89ci0agy2m3mSyq8Y32NuTfmIBs5Jt5pu2anJtE4pB13xKUQa04h9NP4/alLDg=="/>
         </item>
