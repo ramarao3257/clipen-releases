@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.0.13 (Invite friends, get 60 days of Pro)</title>
+            <pubDate>Mon, 28 Dec 2026 09:04:04 GMT</pubDate>
+            <sparkle:version>642</sparkle:version>
+            <sparkle:shortVersionString>2.0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.0.13/Clipen-2.0.13.642.dmg" length="40753765" type="application/octet-stream" sparkle:edSignature="CnIYioj+lwFmDxds9XZ2aHhLmEhpyoyD2/VT91jwwGRBRnlejgksAXG7lIAPyHLZqAE73+J7haLmPC/Xzy+RDA=="/>
+        </item>
+        <item>
             <title>2.0.12 (Invite friends, get Pro free)</title>
             <pubDate>Sun, 27 Dec 2026 22:49:59 GMT</pubDate>
             <sparkle:version>641</sparkle:version>
