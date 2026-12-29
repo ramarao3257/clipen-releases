@@ -4,6 +4,15 @@
         <title>Clipen</title>
         <item>
             <title>2.1.3 Beta (Clipen 2.1.3)</title>
+            <pubDate>Tue, 29 Dec 2026 11:58:11 GMT</pubDate>
+            <sparkle:version>652</sparkle:version>
+            <sparkle:shortVersionString>2.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.1.3-beta.652/Clipen-2.1.3.652.dmg" length="41297486" type="application/octet-stream" sparkle:edSignature="rkbOU220N9RjCSTeebSDDCip34aJCbssJLWezmmwxe1uAMp3shEZLRlm1V5I59iq2cp8NnPbKdpJG84D03JbAg=="/>
+        </item>
+        <item>
+            <title>2.1.3 Beta (Clipen 2.1.3)</title>
             <pubDate>Tue, 29 Dec 2026 10:46:44 GMT</pubDate>
             <sparkle:version>651</sparkle:version>
             <sparkle:shortVersionString>2.1.3</sparkle:shortVersionString>
