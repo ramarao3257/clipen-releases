@@ -3,6 +3,14 @@
     <channel>
         <title>Clipen</title>
         <item>
+            <title>2.1.7 (Clipen 2.1.7)</title>
+            <pubDate>Sat, 02 Jan 2027 15:01:29 GMT</pubDate>
+            <sparkle:version>657</sparkle:version>
+            <sparkle:shortVersionString>2.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ramarao3257/clipen-releases/releases/download/v2.1.7/Clipen-2.1.7.657.dmg" length="41510351" type="application/octet-stream" sparkle:edSignature="pR51RjEG3/r2r3BslTPQMLG5K/PTZR5ogtOw49ki9Ztu+V9ukF4WNagcxvz6aHB1JyoVH+h3eT2w2QqTdCJmBw=="/>
+        </item>
+        <item>
             <title>2.1.6 (Clipen 2.1.6)</title>
             <pubDate>Sat, 02 Jan 2027 14:28:31 GMT</pubDate>
             <sparkle:version>656</sparkle:version>
